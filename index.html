@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<title>Competitor Watch — monday.com</title>
+<style>
+  :root{--bg:#070707;--card:#0e0e0e;--border:#1d1d1d;--text:#f2f2f2;--dim:#7a7a7a;--mday:#6161ff;--accent:#ff2d2d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{min-height:100vh;background:radial-gradient(1200px 600px at 70% -10%,#15152b 0%,var(--bg) 55%);
+       font-family:'Poppins',sans-serif;color:var(--text);padding:6vh 6vw;}
+  .top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:5vh;}
+  .brand{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--mday);margin-bottom:8px;}
+  h1{font-size:clamp(34px,5vw,68px);font-weight:900;letter-spacing:-0.03em;line-height:.98;}
+  h1 em{font-style:normal;color:var(--mday);}
+  .sub{margin-top:14px;font-size:clamp(14px,1.4vw,18px);color:var(--dim);max-width:620px;line-height:1.5;}
+  .live{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.05em;
+        text-transform:uppercase;color:#bdbdbd;background:var(--card);border:1px solid var(--border);
+        padding:9px 14px;border-radius:999px;}
+  .live::before{content:"";width:9px;height:9px;border-radius:50%;background:#27d17f;box-shadow:0 0 0 4px rgba(39,209,127,.18);}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:26px;}
+  a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--border);
+         border-radius:18px;overflow:hidden;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;}
+  a.card:hover{transform:translateY(-4px);border-color:var(--mday);box-shadow:0 18px 50px rgba(97,97,255,.22);}
+  .shot{aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--border);background:#000;}
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;}
+  .body{padding:22px 24px 26px;}
+  .tag{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);}
+  .ct{font-size:24px;font-weight:800;margin:6px 0 8px;letter-spacing:-0.02em;}
+  .cd{font-size:14px;line-height:1.55;color:#b9b9b9;}
+  .go{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--mday);}
+  .go::after{content:"→";transition:transform .18s;}
+  a.card:hover .go::after{transform:translateX(4px);}
+  .foot{margin-top:6vh;font-size:12.5px;color:var(--dim);line-height:1.7;}
+  .foot b{color:#cfcfcf;font-weight:600;}
+</style>
+</head>
+<body>
+  <div class="top">
+    <div>
+      <div class="brand">monday.com · Competitive Intelligence</div>
+      <h1>Competitor <em>Watch</em></h1>
+      <p class="sub">Live homepages of our top work-management rivals — captured automatically every hour. New features, redesigns and messaging shifts are flagged the moment they ship.</p>
+    </div>
+    <span class="live">Auto-refreshed hourly</span>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="https://innaco-ops.github.io/first-folds-watch/" target="_blank" rel="noopener">
+      <div class="shot"><img src="thumbs/folds.jpg" alt=""></div>
+      <div class="body">
+        <div class="tag">Us vs. Them · at a glance</div>
+        <div class="ct">First Folds</div>
+        <div class="cd">monday.com next to Notion, Asana, ClickUp, Airtable & Smartsheet — just the hero of each homepage, side by side in one screen.</div>
+        <div class="go">Open board</div>
+      </div>
+    </a>
+
+    <a class="card" href="https://innaco-ops.github.io/competitors-watch-/" target="_blank" rel="noopener">
+      <div class="shot"><img src="thumbs/full.jpg" alt=""></div>
+      <div class="body">
+        <div class="tag">Deep look · full pages</div>
+        <div class="ct">Full Homepages</div>
+        <div class="cd">The complete homepage of each of the five peers, ordered by web traffic — scroll the whole page exactly as visitors see it today.</div>
+        <div class="go">Open board</div>
+      </div>
+    </a>
+  </div>
+
+  <div class="foot">
+    <b>How it works:</b> a cloud job screenshots each competitor's homepage every hour, so these boards are always current — nothing to run or maintain.<br>
+    <b>Peers tracked:</b> Notion · Asana · ClickUp · Airtable · Smartsheet &nbsp;·&nbsp; <b>Changes</b> appear with a red flag on the boards.
+  </div>
+</body>
+</html>
