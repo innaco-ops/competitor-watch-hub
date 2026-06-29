@@ -6,6 +6,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#6161ff">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>Competitor Watch — monday.com</title>
 <style>
   :root{--bg:#070707;--card:#0e0e0e;--border:#1d1d1d;--text:#f2f2f2;--dim:#7a7a7a;--mday:#6161ff;--accent:#ff2d2d;}
@@ -75,5 +78,6 @@
     <b>How it works:</b> a cloud job screenshots each competitor's homepage every hour, so these boards are always current — nothing to run or maintain.<br>
     <b>Peers tracked:</b> Notion · Asana · ClickUp · Airtable · Smartsheet &nbsp;·&nbsp; <b>Changes</b> appear with a red flag on the boards.
   </div>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 </body>
 </html>
